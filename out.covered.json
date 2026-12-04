@@ -1,0 +1,6456 @@
+[
+  {
+    "text": "Force show",
+    "count": 8,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Speculative Decoding",
+    "count": 7,
+    "props": [
+      "title",
+      "alt"
+    ]
+  },
+  {
+    "text": "Add a device to your private LM Link network",
+    "count": 5,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Authentication",
+    "count": 5,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Custom Configuration",
+    "count": 5,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "App Onboarding",
+    "count": 4,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Cancelling Predictions",
+    "count": 4,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Chat Completions",
+    "count": 4,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Get Context Length",
+    "count": 4,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Get Model Info",
+    "count": 4,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Handling Aborts",
+    "count": 4,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Image Input",
+    "count": 4,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "List Loaded Models",
+    "count": 4,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Model loaded successfully",
+    "count": 4,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Project Setup",
+    "count": 4,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Structured Response",
+    "count": 4,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Tool Definition",
+    "count": 4,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Working with Chats",
+    "count": 4,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Clear search",
+    "count": 3,
+    "props": [
+      "tooltip"
+    ]
+  },
+  {
+    "text": "Edit mcp.json",
+    "count": 3,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Getting Started",
+    "count": 3,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Learn how it works",
+    "count": 3,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Model Info",
+    "count": 3,
+    "props": [
+      "title",
+      "children"
+    ]
+  },
+  {
+    "text": "My Models",
+    "count": 3,
+    "props": [
+      "children",
+      "title"
+    ]
+  },
+  {
+    "text": "On your other device, download and install the LM Studio app.",
+    "count": 3,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Open in new window",
+    "count": 3,
+    "props": [
+      "tooltip",
+      "label"
+    ]
+  },
+  {
+    "text": "Text Embedding",
+    "count": 3,
+    "props": [
+      "title",
+      "children"
+    ]
+  },
+  {
+    "text": "Using API Tokens in LM Studio",
+    "count": 3,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Accessing Configuration",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Add a Device",
+    "count": 2,
+    "props": [
+      "title",
+      "children"
+    ]
+  },
+  {
+    "text": "Add a device to your personal LM Link network",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Add device",
+    "count": 2,
+    "props": [
+      "tooltip",
+      "children"
+    ]
+  },
+  {
+    "text": "Agentic Flows",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Allow calling servers from mcp.json",
+    "count": 2,
+    "props": [
+      "title",
+      "children"
+    ]
+  },
+  {
+    "text": "API for passing images as input to the model",
+    "count": 2,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "API Reference",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "API to get the maximum context length of a model.",
+    "count": 2,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "APIs for a multi-turn chat conversations with an LLM",
+    "count": 2,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "APIs for representing a chat conversation with an LLM",
+    "count": 2,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "APIs for setting inference-time and load-time parameters for your model",
+    "count": 2,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "APIs to list the available models in a given local environment",
+    "count": 2,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "APIs to load, access, and unload models from memory",
+    "count": 2,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Authentication Required",
+    "count": 2,
+    "props": [
+      "children",
+      "title"
+    ]
+  },
+  {
+    "text": "Auto (real flow)",
+    "count": 2,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "Chat with a model",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Chat with Documents",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Claude Code",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Clear filter term",
+    "count": 2,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Clear Search",
+    "count": 2,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Color Themes",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Completions (Legacy)",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Configuration Parameters",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Configure...",
+    "count": 2,
+    "props": [
+      "label",
+      "children"
+    ]
+  },
+  {
+    "text": "Configuring the Model",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Connected:",
+    "count": 2,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Custom Status Report",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Default Identifier",
+    "count": 2,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "Defining New Fields",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Developer docs",
+    "count": 2,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "Device connected",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Download a model",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Download an LLM",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Enable LM Link for your account to continue.",
+    "count": 2,
+    "props": [
+      "message"
+    ]
+  },
+  {
+    "text": "Enable LM Link to see devices and models.",
+    "count": 2,
+    "props": [
+      "message"
+    ]
+  },
+  {
+    "text": "Extension packs",
+    "count": 2,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Extension Packs",
+    "count": 2,
+    "props": [
+      "title",
+      "children"
+    ]
+  },
+  {
+    "text": "Filter plugins...",
+    "count": 2,
+    "props": [
+      "placeholder"
+    ]
+  },
+  {
+    "text": "First Model Step",
+    "count": 2,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Follow the steps on the previous screen to connect your remote device",
+    "count": 2,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Generate Completions",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Generate text embeddings from input text",
+    "count": 2,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Generating embedding vectors",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Get download status",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Get information about the model",
+    "count": 2,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Get Load Config",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "GPU UI Mock",
+    "count": 2,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Import Models",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Importing and Sharing",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Introduction to Plugins",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Introduction to Tools Provider",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Last seen",
+    "count": 2,
+    "props": [
+      "children",
+      "title"
+    ]
+  },
+  {
+    "text": "Latest Version Installed",
+    "count": 2,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "List Downloaded Models",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "List Local Models",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "List Models",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "List your models",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "LM Link disabled",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "LM Link disabled by admin",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "LM Link not enabled",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "LM Link waitlist",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "LM Studio account",
+    "count": 2,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "LM Studio API Tokens",
+    "count": 2,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Load a model",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Load and Access Models",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Loading model...",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Manage chats",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Manage Models",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Manage Models in Memory",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Mission Control",
+    "count": 2,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Model Catalog",
+    "count": 2,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "Model Loader popover",
+    "count": 2,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Multiple Tools",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "No matching plugins found",
+    "count": 2,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "No README available",
+    "count": 2,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Offline Operation",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Open developer logs in a new window",
+    "count": 2,
+    "props": [
+      "tooltip"
+    ]
+  },
+  {
+    "text": "Open in Chat",
+    "count": 2,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Parallel Requests",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Per-model Defaults",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Plugin name",
+    "count": 2,
+    "props": [
+      "placeholder"
+    ]
+  },
+  {
+    "text": "Plugin Name *",
+    "count": 2,
+    "props": [
+      "children",
+      "label"
+    ]
+  },
+  {
+    "text": "Prompt Template",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Provide a string input for the model to complete",
+    "count": 2,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Pull Updates",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Push New Revisions",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Query which models are currently loaded",
+    "count": 2,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Ready to use",
+    "count": 2,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Real (backend)",
+    "count": 2,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "REST API v0",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Restart plugin process",
+    "count": 2,
+    "props": [
+      "tooltip"
+    ]
+  },
+  {
+    "text": "Results:",
+    "count": 2,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Resume Download",
+    "count": 2,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Search the docs...",
+    "count": 2,
+    "props": [
+      "placeholder"
+    ]
+  },
+  {
+    "text": "Searching Hugging Face...",
+    "count": 2,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Searching LMmy",
+    "count": 2,
+    "props": [
+      "alt"
+    ]
+  },
+  {
+    "text": "Select a device to view models.",
+    "count": 2,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Select stage",
+    "count": 2,
+    "props": [
+      "placeholder"
+    ]
+  },
+  {
+    "text": "Select where to put the plugin",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Set a preferred device",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Setup a link",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Sharing Plugins",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Show Logs",
+    "count": 2,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Show now",
+    "count": 2,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Show toast (default variant)",
+    "count": 2,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Simulate no models",
+    "count": 2,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Single Tool",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Stateful Chats",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Status Reports & Warnings",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Streaming events",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Structured Output",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "System Requirements",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Text Completions",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Text-only Generators",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Theme Components Visualizer",
+    "count": 2,
+    "props": [
+      "label",
+      "children"
+    ]
+  },
+  {
+    "text": "Tokenize text using a model's tokenizer",
+    "count": 2,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Tokenizing text",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Tool calling generators",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Tool Use",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Unload a model",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Use MCP Servers",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Use real flow",
+    "count": 2,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Waiting for device to connect...",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Your account is currently waitlisted for LM Link.",
+    "count": 2,
+    "props": [
+      "message"
+    ]
+  },
+  {
+    "text": "Your new device is now linked to your LM Studio account.",
+    "count": 2,
+    "props": [
+      "subtitle"
+    ]
+  },
+  {
+    "text": "Your organization disabled LM Link for this account.",
+    "count": 2,
+    "props": [
+      "message"
+    ]
+  },
+  {
+    "text": "'md' (default)",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "(Use this model in the server)",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "A MCP server with the same name already exists. Adding this will overwrite the existing MCP server.",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "A program that's responsible for generating the tokens used in the chat",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Account status simulation active",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Active Generator",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Add a device",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Add custom configuration options to your tools provider",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Add Device — Modal",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "Add local...",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Add MCP Server",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Add MCP server configuration",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Add MCP servers to LM Studio using a deeplink",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Adding entries for tool names and descriptions here can help generate and prepopulate boilerplate code in your plugin. These can be modified after generation",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Additional Components",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Admin Disabled",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "Advanced settings",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "All presets failed to import",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "All presets imported successfully",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "All set",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "All tools allowed",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "All types",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Allow other devices in your network use this LM Studio API server",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Allow per-request MCPs",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Allow per-request remote MCP servers",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Always allow",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Always allow all tools",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Another option",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Answers to common questions about LM Link.",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Anthropic Compatibility Endpoints",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Any incoming policy",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Any outgoing policy",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "API Changelog",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "API clients can use dynamic remote MCP servers specified in the request",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "API clients can use servers you defined in your mcp.json in LM Studio",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "API Model Identifier",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "API Usage",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "App Update — Available Toast",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "App Update — Downloaded Toast",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "App Update — Downloading Toast",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "App Update — Failed Toast",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "App Update — Modal",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "App Update — New Update Available",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "App Updated — Recently Updated Toast",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "App Updated — Release Notes Modal",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "App Updated — Release Notes Tab",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "Ask before running",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "At least 3 characters are required",
+    "count": 1,
+    "props": [
+      "message"
+    ]
+  },
+  {
+    "text": "Audio Visualizer Playground — Modal",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "Authenticate with LM Studio Hub (beta).",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Authentication failed",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Authentication in Progress",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Authentication Successful",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Auto (real)",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "Available models",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Back to manage versions",
+    "count": 1,
+    "props": [
+      "tooltip"
+    ]
+  },
+  {
+    "text": "Background / Surface",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Be mindful: MCPs are useful, but they can be dangerous",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Best approximation. May differ from other monitors",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Border accent",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Button Variants",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Can only be enabled when 'Require Authentication' is on",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "Cancel authentication",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Card A shows how a two-column layout can hold structured content.",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Card B uses the same container for consistent spacing and style.",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Catalog: fetch failed",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "Catalog: loading",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "Change source model file",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Chat Input Debug Tab",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "Chat Tab System Debug Visualizer",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "Check for updates",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Check LM Link connection status and see connected peers.",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Check the status of your running LM Studio server instance.",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Check whether llmster is running.",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Checkbox 'color' variants",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Checkbox 'size' variants",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Checkbox size: lg",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Checkbox size: md (marked as 'default')",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Checkbox size: sm",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Checking LM Link access",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Choose a download option",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Choose a language",
+    "count": 1,
+    "props": [
+      "placeholder"
+    ]
+  },
+  {
+    "text": "Choose a language *",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "Choose a preferred device to load models via LM Link",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Choose an Action",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Choose DFlash draft model",
+    "count": 1,
+    "props": [
+      "placeholder"
+    ]
+  },
+  {
+    "text": "Choose DSpark draft model",
+    "count": 1,
+    "props": [
+      "placeholder"
+    ]
+  },
+  {
+    "text": "Choose model identifier",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Choose template",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Choose Template",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Choose the option that matches how you can access the machine you want to link.",
+    "count": 1,
+    "props": [
+      "subtitle"
+    ]
+  },
+  {
+    "text": "Clear all",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Clear history",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Clear logs",
+    "count": 1,
+    "props": [
+      "tooltip"
+    ]
+  },
+  {
+    "text": "Clear recently created",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Clone an artifact from LM Studio Hub to a local folder (beta).",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Clone for Local Development",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Close prompt editor",
+    "count": 1,
+    "props": [
+      "tooltip"
+    ]
+  },
+  {
+    "text": "Cloud NGLLM",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Color Variants",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Complete sign-in in your browser.",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Compute Device",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Config Presets",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Configure llmster to run on startup using systemctl on Linux",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Configure server settings for LM Studio API Server",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Confirm dialog shown when unsaved changes exist",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Confirmation / summary",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Confirmation + dev instructions modal",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Connect a new device to your LM Link.",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Connect a server or screenless machine using the terminal.",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Connect another device to your Network and use its models from anywhere.",
+    "count": 1,
+    "props": [
+      "subtitle"
+    ]
+  },
+  {
+    "text": "Connect MCP servers to LM Studio",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Connected means this device currently has an outgoing LM Link channel open to the peer.",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Content not found",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Continue to LM Studio",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Copy absolute path",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "Copy Effective JSON",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Copy Info",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Copy model identifier",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "Copy Overrides JSON",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "CPU Architecture",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Create a new plugin",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Create a New Plugin - Select Type",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "Create a new token with initial permissions",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Create a Tools Provider - Details Form",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "Create an account to publish projects and join organizations.",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Create new permission token",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Create Permission Token — Modal",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "Create Prediction Loop Handler",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "Create prompt preprocessor",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "Create responses with support for streaming, reasoning, prior response state, and optional Remote MCP tools.",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Create Tools Provider",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "Create Virtual Model Modal",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "Create Virtual Model Modal — Details",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "Create Virtual Model Modal — Post-Creation",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "Current device count",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Current:",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Custom Imported Icons",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Custom Tool Calling",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Customize LM Studio's color theme",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Debug borders",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Define a collection of tools to be used by the LLM",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Delete Chat — Confirm",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "Delete Folder — Confirm",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "Delete this tool initializer",
+    "count": 1,
+    "props": [
+      "tooltip"
+    ]
+  },
+  {
+    "text": "Deleting remote models",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Deselect all",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Details:",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Dev forced recommended model",
+    "count": 1,
+    "props": [
+      "message"
+    ]
+  },
+  {
+    "text": "Dev Instructions (post-create)",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "Dev mode",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Dev Plugin",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Developer Logs",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Device ID",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Device linked:",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Devices — Modal",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "Diagnose Issue",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Dialog / NModal",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Dialog content",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Dialog shown for model links",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Dialog trigger",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Didn't work?",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Direct Model Search Disabled by Enterprise Policy",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Directions and permissions are shown per network. Later permission entries override earlier ones.",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Disable LM Link on this device from the CLI.",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Disconnect (coming soon)",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Discover and download supported LLMs in LM Studio",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Discover Modal",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Dismissable dialog preview",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Domain Control",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Don't show this warning again",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Download a model and start a simple Chat session using the REST API",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Download and run Large Language Models like Qwen, Mistral, Gemma, or gpt-oss in LM Studio.",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Download Completed — Toast",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "Download completed 🎉",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Download paused",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Download the Locally app and sign in to your account",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Downloads:",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Draft model",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Draft probability",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "Dropdown item 1",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Dropdown item 2",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Dropdown item 3",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Dropdown Menu",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Dropdown menu trigger",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Edit in prompt editor",
+    "count": 1,
+    "props": [
+      "tooltip"
+    ]
+  },
+  {
+    "text": "Edit...",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Editing mcp.json",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Enable Developer Mode",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Enable LLMs to interact with external functions and APIs.",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Enable LM Link",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Enable LM Link on this device from the CLI.",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Enable LM Link to use models from your remote devices.",
+    "count": 1,
+    "props": [
+      "message"
+    ]
+  },
+  {
+    "text": "Enable multi-GPU mock rows",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Enable override",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Enable parallel requests via continuous batching",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "End-to-end encrypted. Works for local devices, LLM rigs, or cloud VMs.",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Enforce a structured response from the model using Pydantic models or JSON Schema",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Enforce LLM response formats using JSON schemas.",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Enrich the prompt with additional context before sending it to the LLM",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Enter a description (optional)",
+    "count": 1,
+    "props": [
+      "placeholder"
+    ]
+  },
+  {
+    "text": "Enter a model key",
+    "count": 1,
+    "props": [
+      "placeholder"
+    ]
+  },
+  {
+    "text": "Enter a valid array of tools...",
+    "count": 1,
+    "props": [
+      "placeholder"
+    ]
+  },
+  {
+    "text": "Enter a valid JSON schema...",
+    "count": 1,
+    "props": [
+      "placeholder"
+    ]
+  },
+  {
+    "text": "Enterprise policy disabled MCP modal",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Ephemeral MCP",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Error fetching staff picks",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Example usage with curl:",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Example, \"Only answer in rhymes\"",
+    "count": 1,
+    "props": [
+      "placeholder"
+    ]
+  },
+  {
+    "text": "Existing UI Variants",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Failed to download update",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Favor loading models on this device when possible",
+    "count": 1,
+    "props": [
+      "subtitle"
+    ]
+  },
+  {
+    "text": "Fetching model...",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Filter by name, group, or id…",
+    "count": 1,
+    "props": [
+      "placeholder"
+    ]
+  },
+  {
+    "text": "Filter by token path (e.g., chat.chatinput)",
+    "count": 1,
+    "props": [
+      "placeholder"
+    ]
+  },
+  {
+    "text": "Filter models...",
+    "count": 1,
+    "props": [
+      "placeholder"
+    ]
+  },
+  {
+    "text": "Filters:",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Final step with a close action.",
+    "count": 1,
+    "props": [
+      "subtitle"
+    ]
+  },
+  {
+    "text": "Force Chat Model Loader",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Force Download First Model onboarding UI state",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Force modal content to show update available",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Force Restart",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Force Server Options",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Force Show Mission Control",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Frequently Asked Questions",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Full create virtual model flow",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "function to process the user prompt before it goes to the LLM",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Generate embedding vectors from input text.",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Generator subtitle",
+    "count": 1,
+    "props": [
+      "subtitle"
+    ]
+  },
+  {
+    "text": "Get Started",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Get started by adding another device to your link",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Get started with LM Studio",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Get the current weather in a given location",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Get the load configuration of the model",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Get the status of model downloads",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Get up and running with the LM Studio API",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Getting started with LM Studio's Python SDK",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Go ahead and publish something",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Go to Settings",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Good Choice",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Got It",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Gracefully handle user-aborted tool executions in your tools provider",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "GUI-less operation of LM Studio: run in the background, start on machine login, and load models on demand",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Hook this up to real state or async flows when you are ready.",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Hover preview in red",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "How do I use permission tokens?",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "How It Works — Modal",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "How to link a device",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "How to provide local documents to an LLM as additional context",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "How to publish your LM Studio plugins so they can be used by others",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "How to pull the latest revisions of your Presets, or presets you have imported from others.",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "How to use npm packages in LM Studio plugins",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "I pinky promise to follow the above.",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Idle TTL",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Idle TTL and Auto-Evict",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Illustration of multiple devices connected",
+    "count": 1,
+    "props": [
+      "alt"
+    ]
+  },
+  {
+    "text": "Import a local model file into your LM Studio models directory.",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Imported Apple Icons",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Imported Icons",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Incoming permissions",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Incoming policy",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Inference Overrides (relative to base layer defaults):",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Initializing plugin...",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Input 'color' variants",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Input 'size' variants",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Install (coming soon)",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Install flow entry modal",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Install from URL",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Install Plugin from URL",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "Installed versions",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Internal Palette",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Introducing: LM Link",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Invalid JSON",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Invalid Tool Array",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "ISA Extensions",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Items you publish to the Hub will appear here.",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Last updated:",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Last Updated:",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Learn how to maintain conversation context across multiple requests",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Learn how to use Model Context Protocol (MCP) servers with LM Studio API.",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Learn More",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Learn more about permission tokens in the documentation",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Learn more.",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Let’s download your first AI model to run locally.",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Let's Go",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Link a device",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "List all downloaded models in your LM Studio installation.",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "List, edit permissions, revoke",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Llama.cpp runtime with Bionic acceleration",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "LM Link — Manage Runtimes Toast",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "LM Link Account Status Simulation",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "LM Link Add Device",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "LM Link Add Device Modal",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "LM Link connection",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "LM Link How It Works",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "LM Link How It Works Modal",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "LM Link is a network between your devices. An account is required in order to associate your LM Link with your user, and to facilitate device discovery.",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "LM Link is connecting...",
+    "count": 1,
+    "props": [
+      "message"
+    ]
+  },
+  {
+    "text": "LM Link is not available",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "LM Link is turned off",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "LM Link Issues Simulation",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "LM Link Message Debug",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "LM Link Peers Debug",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "LM Link update required",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "LM Studio account settings",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "LM Studio API",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "LM Studio app",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "LM Studio as a Local LLM API Server",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "LM Studio can operate entirely offline, just make sure to get some model files first.",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "LM Studio Developer Docs",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "LM Studio expects the following directory structure for models:",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "LM Studio in your language",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "LM Studio is available in English, Chinese, Spanish, French, German, Korean, Russian, and 26+ more languages.",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "LM Studio Plugin",
+    "count": 1,
+    "props": [
+      "tooltip"
+    ]
+  },
+  {
+    "text": "LM Studio UI screenshot",
+    "count": 1,
+    "props": [
+      "alt"
+    ]
+  },
+  {
+    "text": "LM Studio's REST API for local inference and model management",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Lmmy (LM Studio mascot) the Builder, standing with a hammer and toolbox",
+    "count": 1,
+    "props": [
+      "alt"
+    ]
+  },
+  {
+    "text": "Lmmy (the mascot) outlined",
+    "count": 1,
+    "props": [
+      "alt"
+    ]
+  },
+  {
+    "text": "LMmy with cups connected by strings",
+    "count": 1,
+    "props": [
+      "alt"
+    ]
+  },
+  {
+    "text": "Load Model",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Load models on remote machines and use them as if they are local.",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Load or unload models, set context length, GPU offload, TTL, or estimate memory usage without loading.",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Load Overrides (relative to base layer defaults):",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Load settings model",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Loaded models",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Loaded Models",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Loader row content",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Loading extension packs…",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Loading hardware info...",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Loading plugins...",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Loading tools...",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Loading...",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Local AI on your computer.",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Local Models",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Locally app setup",
+    "count": 1,
+    "props": [
+      "alt"
+    ]
+  },
+  {
+    "text": "Logging out removes the compute-device identity from this machine so it can log in normally again.",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Make your plugin available for others to download, like, or fork on the LM Studio Hub",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Manage conversation threads with LLMs",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Manage LM Studio inference runtimes from the CLI.",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Manage on web",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Manage Permission Tokens — Modal",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "Manage Tokens",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Manage Tokens — Detail Stage",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "Manual tooltip trigger",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Max devices allowed",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Max draft tokens",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "MCP • Add Server Modal",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "MCP • Disabled by Policy",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "MCP • JSON Warning",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "MCP • Server Created Toast",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "MCP Name",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "MCP Server Added!",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "MCP Servers Disabled by Enterprise Policy",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Memory Capacity",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Min draft tokens",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "Mission Control — User Profile",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "MLX Vision Models",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Mock GPU count",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Modal Button",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Modal Flows",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Model Card",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Model Deep Link Dialog",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "Model Download Resolution — Modal",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "Model Files",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Model Guardrails — Error Toast",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "Model Information",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Model Key",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Model Search",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Model thumbnail",
+    "count": 1,
+    "props": [
+      "alt"
+    ]
+  },
+  {
+    "text": "Model:",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Model: downloading",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "Model: owned",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "Model: paused",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "Model: ready to download",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "Models directory options",
+    "count": 1,
+    "props": [
+      "tooltip"
+    ]
+  },
+  {
+    "text": "Models on the remote device",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "More options",
+    "count": 1,
+    "props": [
+      "tooltip"
+    ]
+  },
+  {
+    "text": "Multi-step demo",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Multi-step demo modal",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "My Devices",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "My Test Token",
+    "count": 1,
+    "props": [
+      "placeholder"
+    ]
+  },
+  {
+    "text": "Networks:",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "New update available modal",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "New version available",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "No color classes",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "No connected peers.",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "No directory yet",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "No entries",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "No extension packs found.",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "No hardware info available",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "No installed extension packs.",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "No LM Link messages captured.",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "No LM Link peers available.",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "No matching results",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "No matching tokens",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "No models loaded yet.",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "No Override",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "No overrides",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "No plugin selected",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "No recommendation",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "No remote devices",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "No results found for this filter",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "No token selected.",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "No tokens yet. Create one to get started.",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "None (ignore issues)",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "None exists yet:",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Not Found",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Not Requested",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "OAuth configuration required",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Old (For reference in replacements)",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Online:",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Opacity opacity shades (for visual mapping / reference)",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Open discover modal in \"My Models\" mode",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Open discover modal in \"Search\" mode",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Open docs stage inside the modal",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Open Frosted Glass Popover (experimental)",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Open in an external window",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "Open in browser",
+    "count": 1,
+    "props": [
+      "tooltip"
+    ]
+  },
+  {
+    "text": "Open manage modal at detail stage",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Open plugin working directory",
+    "count": 1,
+    "props": [
+      "tooltip"
+    ]
+  },
+  {
+    "text": "Open the 0.4.0 onboarding modal at step 1",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Open the 0.4.0 onboarding modal at step 2",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Open the 0.4.0 onboarding modal at step 3",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Open the 0.4.0 onboarding modal at step 4",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Open the Account section in Mission Control",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Open the Settings NModal",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Opened in editor",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Optionally auto-unload idle models after a certain amount of time (TTL)",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Optionally set or modify the model's prompt template",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Outgoing permissions",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Outgoing policy",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Overlay tokens are opacity-based, low opacity layers of white or black applied on top of surfaces to create depth",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Override Domain Type",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Override Domain Type Applied",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Override Domain Type Removed",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Overriding the domain type will force LM Studio to treat the model as a different type, allowing you to, for example, use an LLM as a text embedding model.",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Peer Hardware Survey (GGUF)",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Peer online",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Peers:",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Per Tool",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Per-tool permissions",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Permission Tokens — Docs",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "Permission tokens allow you to give specific permissions to API requests sent to your LM Studio server. For example, you can control whether or not API clients can access MCP servers in your local mcp.json file.",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Persist overrides locally",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Pill Toast — Bottom Right (Simple)",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "Pill Toast — Bottom Right (With Progress)",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "Pill Toast — Top Center (Simple)",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "Pill Toast — Top Center (With Progress)",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "PLEASE do NOT report bugs on github or discord",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "PLEASE do NOT share any screenshots on social media",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Please save your secret key in a safe place, it will not be shown again. Any client program using this permission token will be able to access the server with the permissions you assigned.",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Please update LM Studio to continue using LM Link.",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "PLEASE use the new \"🪲 Report Bug\" button in the app footer to report bugs",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Plugin created successfully",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Plugin Download Resolution — Modal",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "Plugins can execute code. Only install plugins from authors you trust.",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Plugins you created are stored locally on your computer. You will select where to store the files in the next step. You can decide to publish your plugin later.",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Popover trigger",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Post Export — Snack (Markdown)",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "Post-Creation Snack",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "Power features for developers and advanced users.",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Preparing PDF export...",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Preparing sign-in flow. Review the URL prompt to continue.",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Preset Download From Hub",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "Preset Import - Failure",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "Preset Import - Mixed",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "Preset Import - Success",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "Preset Publish — Modal",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "Preset Publish — Success",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "Preset Publish Unsaved Changes — Modal",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "Preset Pull - Error",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "Preset Pull - In Progress",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "Preset Pull - Success",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "Preset Pull - Unsaved Prompt",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "Preset Pull - Up To Date",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "Preview delete chat confirmation",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Preview delete folder confirmation",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Prompt Preprocessor",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Prompt Preprocessor subtitle",
+    "count": 1,
+    "props": [
+      "subtitle"
+    ]
+  },
+  {
+    "text": "Provision your first link",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Publish a Preset",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Publish flow entry modal",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Publish flow entry modal with unsaved changes warning",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Publish new revisions of your Presets to the LM Studio Hub.",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Publish Plugin",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "Publish step modal",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Publish to the LM Studio Hub",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Publish Your Presets",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Publish your Presets to the LM Studio Hub. Share your Presets with the community or with your colleagues.",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Pull modal for downloading a preset",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Q5_K_M (Recommended)",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "RAG Onboarding Dialog",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "Raw Message",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Raw Updates",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Reachable at:",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Read the docs",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Read the docs about preset publishing",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Recent Development Plugins",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Recently created plugin snack",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Recently updated release notes",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Recently updated release notes tab in Settings",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Refresh devices",
+    "count": 1,
+    "props": [
+      "tooltip"
+    ]
+  },
+  {
+    "text": "Refresh staff picks",
+    "count": 1,
+    "props": [
+      "tooltip"
+    ]
+  },
+  {
+    "text": "Refresh waitlist status",
+    "count": 1,
+    "props": [
+      "tooltip"
+    ]
+  },
+  {
+    "text": "Refreshing...",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Remove from List",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Remove plugin shortcut",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "Removed from waitlist at (optional)",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Rename this device on LM Link from the CLI.",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "REPL Usage",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Require Authentication",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Reset All",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Reset to default",
+    "count": 1,
+    "props": [
+      "tooltip"
+    ]
+  },
+  {
+    "text": "Resolve model artifact dependencies",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Resolve plugin artifact dependencies",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Resolving...",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Reveal in My Models table",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Revision:",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Revoke token",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Routes & Sections",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Run in development mode",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Run LM Studio as a service (headless)",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Runtime Detail",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Runtime Update Available — Toast",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "Runtime Updated — Toast",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "Sad LMmy avatar",
+    "count": 1,
+    "props": [
+      "alt"
+    ]
+  },
+  {
+    "text": "Safety warning when editing mcp.json",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Save your system prompts and other parameters as Presets for easy reuse across chats.",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Scoped Buttons (internally applied default color/size variants and min-width)",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Search and download models from the command line.",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Search extension packs",
+    "count": 1,
+    "props": [
+      "placeholder"
+    ]
+  },
+  {
+    "text": "Search for plugins on LM Studio Hub...",
+    "count": 1,
+    "props": [
+      "placeholder"
+    ]
+  },
+  {
+    "text": "Search the developer docs",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Search, download, and manage engine, framework, and model extension packs.",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Search, download, and manage engines, frameworks, and models",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Searching...",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Secondary callout",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Segmented Control",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Select a download option...",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Select a model to see speculation options.",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Select a model to view details",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Select a model…",
+    "count": 1,
+    "props": [
+      "placeholder"
+    ]
+  },
+  {
+    "text": "Select all",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Select folder to save Python script",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Select issue",
+    "count": 1,
+    "props": [
+      "placeholder"
+    ]
+  },
+  {
+    "text": "Select state",
+    "count": 1,
+    "props": [
+      "placeholder"
+    ]
+  },
+  {
+    "text": "Select state…",
+    "count": 1,
+    "props": [
+      "placeholder"
+    ]
+  },
+  {
+    "text": "Select the folder to create the plugin in",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Select the model components to delete",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Select the model components to reveal",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Selected Device Hardware Survey (GGUF)",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Send a chat history and get the assistant's response.",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Send a message to a model and receive a response. Supports MCP integration.",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Send a Messages request and get the assistant's response.",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Send turns through the backend cloud NGLLM path and inspect the raw stream.",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Serve on Local Network",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Server Logs",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Server not running",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Server Port",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Server Settings",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Server Settings popover",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Set as preferred device",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Set the preferred device for model resolution on LM Link.",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Settings NModal",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "Setup llmster as a Startup Task on Linux",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Show a Debug tab in the chat right sidebar for the current input document",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Show a pill with progress bar at bottom-right",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Show a pill with progress bar at top-center",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Show a simple pill at bottom-right",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Show a simple pill at top-center",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Show auth URL",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Show available endpoints",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "Show created summary with token string",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Show gradient background",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Show information about currently loaded models from the command line.",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Show Link a device modal",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Show LM Link onboarding modal",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Show logs",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "Show More",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Show more advanced settings and developer features",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Show My Devices in a resizable modal",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Show on Web",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Show overrides only",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Show plugin info",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Show scaffold debug borders",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Show snack (default variant)",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Show snack (error variant)",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Show snack (success variant)",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Show the dev audio visualizer playground modal",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Show the standalone animated text preview components",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Show toast (destructive variant)",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Show toast (error variant)",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Show toast (success variant)",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Shows insufficient resources toast with settings",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Shows the real error toast",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Shows the update-available toast for a runtime",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Shows the updated toast with release notes",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Sidebar content",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Sign out",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Simulate account status fetch error",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Simulate completed artifact download",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Simulate LM Link missing runtime error toast",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Size on disk",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Size Variants",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Sizes \"sm\", \"md\", \"lg\"",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Skip for now",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Some label for your reference, e.g. 'My Python script'",
+    "count": 1,
+    "props": [
+      "placeholder"
+    ]
+  },
+  {
+    "text": "Some presets succeeded, some failed",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Source File",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Speed up generation with a draft model",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Split image demo modal",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Split image onboarding",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Staff Pick",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Staff picks",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Stage: app instructions",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "Stage: intro",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "Stage: linked devices",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "Stage: Q&A",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "Stage: remote models",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "Stage: select mode",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "Stage: terminal instructions",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "Start a chat session with a local model from the command line.",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Start a plugin dev server or install a local plugin (beta).",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Start llmster from the CLI.",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Start the LM Studio local server with customizable port and logging options.",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Start the server to be able to access the model through the API",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Starter Kits",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "Status:",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Step 1 card",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Step 1 introduces the layout and keeps the message short.",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Step 1 introduces the pattern and keeps the layout stable as you move forward.",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Step 1 modal for selecting plugin type",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Step 2 (preset + config)",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Step 2 demonstrates shared layout helpers and step height tracking.",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Step 2 is a focused explanation with supporting visuals.",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Step 2 modal for entering details",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Step 3 closes the modal and finishes the demo flow.",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Step 3 continues into the full-width Q&A view.",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Stop llmster from the CLI.",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Stop the running LM Studio server instance.",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Stream logs from LM Studio. Useful for debugging prompts sent to the model.",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Success row content",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Success screen content",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Supported CPU, GPU types for LM Studio on Mac (M1/M2/M3/M4), Windows (x64/ARM), and Linux (x64/ARM64)",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Swap this with any layout you need.",
+    "count": 1,
+    "props": [
+      "subtitle"
+    ]
+  },
+  {
+    "text": "Swatch book",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Terms of Use",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "The city and state, e.g. San Francisco, CA",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "The following uncategorized models were found on your system:",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "The local server is not running",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "The local server is reachable at:",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "The REST API includes enhanced stats such as Token / Second and Time To First Token (TTFT), as well as rich information about models such as loaded vs unloaded, max context, quantization, and more.",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "The working directory provided to the plugins running in this chat.",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "There are pending changes to the model settings that require a reload to take effect.",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "This can be a security risk: in case you defined MCP servers that have access to your file system or private data.",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "This Device",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "This is a lightweight template-driven flow.",
+    "count": 1,
+    "props": [
+      "subtitle"
+    ]
+  },
+  {
+    "text": "This layout mirrors the add-device card pattern.",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "This model is from a verified author",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "This model supports reasoning",
+    "count": 1,
+    "props": [
+      "tooltip"
+    ]
+  },
+  {
+    "text": "This option requires \"Require Authentication\" to be enabled.",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "This plugin contains no custom settings",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "This plugin includes tools",
+    "count": 1,
+    "props": [
+      "tooltip"
+    ]
+  },
+  {
+    "text": "This recently created plugin is not running",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "This server does not support Dynamic Client Registration. Add credentials in the MCP config, then click Restart.",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "This token allows it, but the server setting is OFF. Enable it in Server Settings to take effect.",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "This version is NOT final. Expect things to change. There will be bugs.",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Toast shown after MCP server created",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Toggle bottom-of-chat tab debugger",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Toggle integration on to show options",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Token Created — Modal",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "Tool description",
+    "count": 1,
+    "props": [
+      "placeholder"
+    ]
+  },
+  {
+    "text": "Tool name",
+    "count": 1,
+    "props": [
+      "placeholder"
+    ]
+  },
+  {
+    "text": "Tool Template Initialization",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Tools and Function Calling",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Tools Provider",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Tools subtitle",
+    "count": 1,
+    "props": [
+      "subtitle"
+    ]
+  },
+  {
+    "text": "Tooltip content",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Top-center snack after export",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Total Memory",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Trust and Open in Browser",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Try again",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Trying to reconnect...",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Two lmmys talking through a cup phone",
+    "count": 1,
+    "props": [
+      "alt"
+    ]
+  },
+  {
+    "text": "Type a message...",
+    "count": 1,
+    "props": [
+      "placeholder"
+    ]
+  },
+  {
+    "text": "Uncategorized models found",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Unexpected internal error",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Unified Memory",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Unload a loaded model from memory",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Unload all models",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "Unsaved Changes (relative to current preset):",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Up-to-date row content",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Update Available",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Update downloaded and ready",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Update is downloading",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Update llmster to the latest version.",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Updated model source",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Updated to LM Studio X.Y.Z with release notes button",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Updates and changes to the LM Studio API.",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Upload the current folder's artifact to LM Studio Hub (beta).",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Upload your model definition to the LM Studio Hub.",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Use a remote device's model via the REST API with LM Link",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Use a remote device's model with coding tools like Claude Code and Codex via LM Link",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Use Claude Code with LM Studio",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Use Codex with LM Studio",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Use in New Chat",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Use LM Link to access your local models wherever you are, over a secure and end-to-end encrypted connection.",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Use LM Studio from other apps or from your code.",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Use LM Studio on a Mac, Windows, or Linux device.",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Use LM Studio with external tools and apps.",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Use local models on remote devices",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Use model files you've downloaded outside of LM Studio",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Use real issues",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Use real state",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Use this for a short summary or a quick selection.",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Use your local models, remotely.",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "User Disabled",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "User Interface",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "User or Developer",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Uses opacity internally, baked into Tailwind token definitions. Being opacity based, works consistently against any background color",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Using LM Link",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Using LM Link with Integrations",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Using MCP via API",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Valid JSON",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Valid Tool Array",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Verified Publisher",
+    "count": 1,
+    "props": [
+      "tooltip"
+    ]
+  },
+  {
+    "text": "Version Manager",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "View details...",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "View instructions under your Recently Created plugins to run your new plugin",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "View on the Hub",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "View README",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Virtual model created",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Visible networks",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Visualize theme components",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "VRAM Capacity",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Waitlisted at (optional)",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "We ask that you...",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Welcome to 0.4.0 — Step 1",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "Welcome to 0.4.0 — Step 2",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "Welcome to 0.4.0 — Step 3",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "Welcome to 0.4.0 — Step 4",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "Welcome to LM Link",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Welcome to LM Studio 0.4.0 Beta!",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Welcome to LM Studio Docs!",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "What are permission tokens?",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "What kind of device are you adding?",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "When enabled, allows API clients to use servers you defined in your mcp.json in LM Studio.",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Why do I need to log in?",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Word Generator Preview — Modal",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "Working Directory",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Working with LM Link",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Wrap up",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "XRay mode",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "You can continue while your model downloads in the background",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "You can import preset files directly from disk, or pull presets made by others via URL.",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "You can set default settings for each model in LM Studio",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "You haven’t published anything to the Hub yet!",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "You should never add MCP servers from an untrusted source.",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "You, soon",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "You're on the LM Link waitlist",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "You're on the waitlist!",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Your devices, linked together",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Your first model",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Your largest models, now in your pocket.",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Your version of LM Studio is no longer supported for LM Link.",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  }
+]

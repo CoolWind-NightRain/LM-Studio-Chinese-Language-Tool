@@ -1,0 +1,1756 @@
+[
+  {
+    "text": "LM Link",
+    "count": 11,
+    "props": [
+      "title",
+      "children"
+    ]
+  },
+  {
+    "text": "Description as ReactNode",
+    "count": 8,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Option 1",
+    "count": 5,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "Option 2",
+    "count": 5,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "This is a toast",
+    "count": 5,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Input variant: inputColorDefault (marked as 'default')",
+    "count": 4,
+    "props": [
+      "placeholder"
+    ]
+  },
+  {
+    "text": "Input variant: inputColorGhost",
+    "count": 4,
+    "props": [
+      "placeholder"
+    ]
+  },
+  {
+    "text": "Input variant: inputColorSurface",
+    "count": 4,
+    "props": [
+      "placeholder"
+    ]
+  },
+  {
+    "text": "The .act() call",
+    "count": 4,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "This is a snack",
+    "count": 3,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Add to LM Studio Button",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Bundled MTP",
+    "count": 2,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Choose a Cloud, Local, or Remote Model",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "cli reference",
+    "count": 2,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "Copy cURL command",
+    "count": 2,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "Create Your First Project",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Decisions (System One)",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Download Local Models",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Engine Override",
+    "count": 2,
+    "props": [
+      "title",
+      "children"
+    ]
+  },
+  {
+    "text": "Hermes Agent",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "How to use the .act() call to turn LLMs into autonomous agents that can perform tasks on your local machine.",
+    "count": 2,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Introduction to model.yaml",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "LLMLoadModelConfig",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "LLMPredictionConfigInput",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "LM Link in Locally",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "LM Studio",
+    "count": 2,
+    "props": [
+      "title",
+      "alt"
+    ]
+  },
+  {
+    "text": "LM Studio, llmster, and lms",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "lms chat",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "lms clone",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "lms daemon down",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "lms daemon status",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "lms daemon up",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "lms daemon update",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "lms get",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "lms import",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "lms link disable",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "lms link enable",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "lms link set-device-name",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "lms link set-preferred-device",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "lms link status",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "lms load",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "lms log stream",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "lms login",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "lms ls",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "lms ps",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "lms runtime",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "lms server start",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "lms server status",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "lms server stop",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "MCP Integrations",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Option 3",
+    "count": 2,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "Projects and Sessions",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Publish a model.yaml",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Select item 1",
+    "count": 2,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Select item 2",
+    "count": 2,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Set Up Billing and Add Credits",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "This page has moved to the Agent section.",
+    "count": 2,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "TooltipWrapper",
+    "count": 2,
+    "props": [
+      "label",
+      "children"
+    ]
+  },
+  {
+    "text": "Understand Credits and Usage",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Using npm Dependencies",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Voice Input in Bionic",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Welcome to LM Studio Bionic",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Working with Documents",
+    "count": 2,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "'lg'",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "'sm'",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "'xs'",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "(Optional)",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "A brief introduction to making plugins for LM Studio using TypeScript.",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Access models from both your local and remote devices in the model loader.\n\nYour chats remain local, while the heavy processing happens on more powerful devices you own.",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Accounts, Plans, and Billing",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Add custom configurations to LM Studio plugins using TypeScript",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "All data and communication between LM Link devices is private and secure.\n\nLM Link is built on top of custom Tailscale mesh VPN, so your devices are never exposed to the public Internet.",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "and follow the steps to enable LM Link in the app.",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Answer typed questions using the Jev (TypeSafe AI)-compatible Decisions endpoint",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Answer typed questions with a decision model.",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Anthropic Compatibility",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "API Reference for LLMLoadModelConfig",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "API to use a draft model in speculative decoding in lmstudio-js",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "API to use a draft model in speculative decoding in lmstudio-python",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Bad Version (badVersion)",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "border-border-faint ^",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "border/10",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "border/20",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "border/30",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "border/40",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "border/5",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "border/50",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "border/60",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "border/70",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "border/80",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "border/90",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Borders are now opacity based. Border tiers are defined as Tailwind variables each using two CSS variables, var(--border-raw), the base border color (usually close to black or white), and var(--border-[tier]-alpha). This allows for additional opacities to still be applied in the frontend if needed",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Build with LM Studio's local APIs and SDKs — TypeScript, Python, REST, and OpenAI, Anthropic, and Jev (TypeSafe AI)-compatible endpoints.",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Changing engine…",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Changing the engine override unloads all instances of this model.",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Checkbox color: checkboxAccent",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Checkbox color: checkboxDefault (marked as 'default')",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Choose external MTP draft model",
+    "count": 1,
+    "props": [
+      "placeholder"
+    ]
+  },
+  {
+    "text": "Coding has moved",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Connect external services to LM Studio via MCP.",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Connect popular services to LM Studio via MCP.",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Create a project and run your first task in LM Studio Bionic.",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "cURL examples",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "curl http://127.0.0.1:1234/api/v1/chat",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Define tools to be called by the LLM, and pass them to the model in the act() call.",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Define tools with the tool() function and pass them to the model in the act() call.",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Demo content",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Demo Modal",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Describe models with the cross-platform model.yaml specification.",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Develop & Publish",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "developer documentation",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Device Disabled (deviceDisabled)",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "Device settings",
+    "count": 1,
+    "props": [
+      "tooltip"
+    ]
+  },
+  {
+    "text": "DevPalette debug model for onboarding UI preview.",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Download LLMs, embedding models, and decision models",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Enforce a structured response from the model using Pydantic (Python), Zod (TypeScript), or JSON Schema",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Failed to update search filter",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Find, download, and use a local model in LM Studio Bionic.",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "foreground/10",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "foreground/20",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "foreground/30",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "foreground/40",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "foreground/5",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "foreground/50",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "foreground/60",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "foreground/70",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "foreground/80",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "foreground/90",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "frostedglass class",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Full modal content here",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Get a list of available models on your system, including LLMs, embedding models, and decision models.",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Get starting with the lms command line utility.",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Getting started with LM Studio's Typescript / JavaScript SDK",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Hosted on ",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Include Splash Drafter models in search results, independently of MLX.",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "inputSize: inputSizeLg",
+    "count": 1,
+    "props": [
+      "placeholder"
+    ]
+  },
+  {
+    "text": "inputSize: inputSizeMd ('default')",
+    "count": 1,
+    "props": [
+      "placeholder"
+    ]
+  },
+  {
+    "text": "inputSize: inputSizeSm",
+    "count": 1,
+    "props": [
+      "placeholder"
+    ]
+  },
+  {
+    "text": "inputSize: inputSizeXl",
+    "count": 1,
+    "props": [
+      "placeholder"
+    ]
+  },
+  {
+    "text": "inputSize: inputSizeXs",
+    "count": 1,
+    "props": [
+      "placeholder"
+    ]
+  },
+  {
+    "text": "Introducing Bionic, the AI agent designed for open models.",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Introducing LM Link. ",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "iPhone or iPad",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Jev Compatibility",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Jev Compatibility Endpoints",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Learn how LM Studio Bionic organizes work, conversations, files, and tabs.",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Learn how to run Llama, DeepSeek, Qwen, Phi, and other LLMs locally with LM Studio.",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Learn when Bionic uses credits and how to read the Billing and Usage page.",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Learn where to file issues and how to contribute to the lms CLI.",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "List available models via the OpenAI-compatible endpoint.",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Llama.cpp (Bionic)",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "LM Runtime",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "LmAppleIconSidebarLeft",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "LmAppleIconSidebarRight",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "LmCreateNewFolder",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "LmDeviceDesktop",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "LmDeviceLaptop",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "LmDeviceMacMini",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "LmDeviceMacPro",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "LmDeviceMacStudio",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "LmDeviceServerStack",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "LmDeviceTablet",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "LmDeviceUnknown",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "LmFolderConnect",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "LmFolderOpened",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "LmLinkIcon2",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "LmLinkIcon3",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Lmmy choosing",
+    "count": 1,
+    "props": [
+      "alt"
+    ]
+  },
+  {
+    "text": "LmMyModelsIcon",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "LmPanelLeftOff",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "LmPanelRightOff",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "LmPanelRightOn",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "lms — LM Studio's CLI",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "lms dev",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "lms dev (Beta)",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "lms push",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "lms push (Beta)",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "LmSidebarRight",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "LmSplitPaneAlt",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "LmSquareCursor",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "LmSquircleDashed",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "lmstudio-js (TypeScript SDK)",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "lmstudio-python (Python SDK)",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Load an LLM, embedding model, or decision model into memory with custom configuration for inference",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Locally is LM Studio's iPhone app.",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Main content goes here",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "model.yaml",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "models/\n\t|__ Publisher/\n\t\t|__ Repository/\n\t\t\t|__ ModelFile.gguf",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "No Access (noAccess)",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "No devices in this network.",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Not Logged In (notLoggedIn)",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "Open an NModal",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "OpenAI Compatibility",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "OpenAI Compatibility Endpoints",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Pick where a Bionic session runs and choose a model that fits the task.",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Popover trigger (with asChild)",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Popular Integrations",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Popular MCP Integrations",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Project menu placeholder",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Projects and Sessions has moved",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "publish plugins",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Python SDK",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "RAM + VRAM",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "RELOAD NEEDED",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "REST API",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Run an LLM API server on localhost with LM Studio",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Select a device to see its details.",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Select item 3",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Send requests to Anthropic-compatible Messages endpoints.",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Send requests to Responses, Chat Completions (text and images), Completions, Embeddings, and Decisions endpoints.",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Send requests to the Jev (TypeSafe AI)-compatible Decisions endpoint",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Set up your lmstudio-js app or script.",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Set up your lmstudio-python app or script.",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "sign in",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Sign in, manage a personal or team plan, and choose who pays for cloud model use.",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "size=\"buttonSizeLg\"",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "size=\"buttonSizeMd\"",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "size=\"buttonSizeSm\"",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "size=\"buttonSizeXl\"",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "size=\"buttonSizeXs\"",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Splash Drafter",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "Stage: iPhone instructions",
+    "count": 1,
+    "props": [
+      "label"
+    ]
+  },
+  {
+    "text": "Stop an ongoing prediction in lmstudio-js",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Stop an ongoing prediction in lmstudio-python",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Text completion for base models (legacy OpenAI endpoint).",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "the documentation.",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "The selected engine is unavailable.",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "The selected engine is unavailable. Open Load to change the engine.",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "This engine is unavailable. Choose None to restore model settings.",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "This page has moved to its new location in the Bionic introduction.",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Toast / Snack",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "TypeScript SDK",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Understand the differences between the LM Studio app, llmster, and lms",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Use Hermes Agent with LM Studio",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Use LM Link to access your local models wherever you are, over a secure and end-to-end encrypted connection.\n\nSeamlessly integrated into the LM Studio experience. Launching in partnership with Tailscale.",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Use LM Studio Bionic for research, writing, analysis, and document tasks.",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Use OpenClaw with LM Studio",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Use skills to teach Bionic repeatable actions and specialized workflows.",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Use voice input with local transcription in Bionic",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Use your LM Studio models on your iPhone and iPad with Locally, the LM Studio mobile app.",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Using lmstudio-python in REPL",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Voice Input",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "When you chat with a model with stream set to true, the response is sent as a stream of events using Server-Sent Events (SSE).",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Work with a local codebase using Bionic's search, editing, and shell tools.",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Working with Documents has moved",
+    "count": 1,
+    "props": [
+      "title"
+    ]
+  },
+  {
+    "text": "Writing generators for LM Studio plugins using TypeScript",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Writing prompt preprocessors for LM Studio plugins using TypeScript",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "Writing tools providers for LM Studio plugins using TypeScript",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  },
+  {
+    "text": "You can use LM Studio at home and at work. By continuing you agree to the ",
+    "count": 1,
+    "props": [
+      "children"
+    ]
+  },
+  {
+    "text": "You can use lmstudio-python in REPL (Read-Eval-Print Loop) to interact with LLMs, manage models, and more.",
+    "count": 1,
+    "props": [
+      "description"
+    ]
+  }
+]

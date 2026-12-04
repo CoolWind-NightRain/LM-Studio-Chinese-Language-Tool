@@ -1,0 +1,15 @@
+{
+  "Added per-model engine and version overrides in Load settings.": "在加载设置中新增了按模型设置引擎与版本覆盖的功能。",
+  "[Mac] Added Splash support for compatible GGUF and MLX models": "[Mac] 为兼容的 GGUF 与 MLX 模型新增 Splash 支持",
+  "Added parsing for inlining reasoning and tool calls.": "新增了内联思考过程与工具调用的解析。",
+  "Model Search now opens as a page instead of a modal.": "模型搜索现在以页面形式打开，不再是弹窗。",
+  "Model Search format, hardware fit, and sort filters now live in the left sidebar.": "模型搜索的格式、硬件适配与排序筛选器现在位于左侧边栏。",
+  "Redesigned the LM Link page: the sidebar lists your networks, and the page shows the selected network's devices next to the selected device's details and models.": "重新设计了 LM Link 页面：边栏列出你的网络，页面在所选设备的详情与模型旁边显示该网络中的设备。",
+  "Release Notes": "发行说明",
+  "Build 2": "构建 2",
+  "Build 1": "构建 1",
+  "CPU-only llama.cpp engine": "纯 CPU 版 llama.cpp 引擎",
+  "Vulkan accelerated llama.cpp engine": "Vulkan 加速的 llama.cpp 引擎",
+  "Nvidia CUDA accelerated llama.cpp engine": "Nvidia CUDA 加速的 llama.cpp 引擎",
+  "Metal accelerated llama.cpp engine": "Metal 加速的 llama.cpp 引擎"
+}

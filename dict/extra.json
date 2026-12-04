@@ -1,0 +1,393 @@
+{
+  "polish": {
+    "token数": "Token 数",
+    "Token数": "Token 数",
+    "此运行环境被认为与您的机器不兼容。它很可能无法正常工作。": "该运行时与你的机器不兼容，很可能无法正常工作。"
+  },
+  "patterns": [
+    [
+      "^(\\d[\\d.,]*[KMG]?)\\s+tokens?$",
+      "",
+      "$1 个 Token"
+    ],
+    [
+      "^App Settings \\((.+)\\)$",
+      "",
+      "应用设置（$1）"
+    ],
+    [
+      "^token：(.*)$",
+      "",
+      "Token：$1"
+    ],
+    [
+      "留档",
+      "g",
+      "文档"
+    ],
+    [
+      "^(\\d[\\d,]*)\\s+models?$",
+      "",
+      "$1 个模型"
+    ],
+    [
+      "^(\\d[\\d,]*)\\s+files?$",
+      "",
+      "$1 个文件"
+    ],
+    [
+      "^(\\d[\\d,]*)\\s+folders?$",
+      "",
+      "$1 个文件夹"
+    ],
+    [
+      "^(\\d[\\d,]*)\\s+items?$",
+      "",
+      "$1 项"
+    ],
+    [
+      "^(\\d[\\d,]*)\\s+results?$",
+      "",
+      "$1 条结果"
+    ],
+    [
+      "^(\\d[\\d,]*)\\s+chats?$",
+      "",
+      "$1 个聊天"
+    ],
+    [
+      "^(\\d[\\d,]*)\\s+messages?$",
+      "",
+      "$1 条消息"
+    ],
+    [
+      "^(\\d[\\d,]*)\\s+tokens?$",
+      "",
+      "$1 Token"
+    ],
+    [
+      "^(\\d[\\d,]*)\\s+layers?$",
+      "",
+      "$1 层"
+    ],
+    [
+      "^(\\d[\\d,]*)\\s+downloads?$",
+      "",
+      "$1 次下载"
+    ],
+    [
+      "^(\\d[\\d,]*)\\s+selected$",
+      "",
+      "已选择 $1 项"
+    ],
+    [
+      "^(\\d[\\d,]*)\\s+of\\s+(\\d[\\d,]*)$",
+      "",
+      "$1 / $2"
+    ],
+    [
+      "^Showing\\s+(\\d[\\d,]*)\\s+of\\s+(\\d[\\d,]*)$",
+      "",
+      "显示 $1 / $2"
+    ],
+    [
+      "^(\\d+)\\s+seconds? ago$",
+      "",
+      "$1 秒前"
+    ],
+    [
+      "^(\\d+)\\s+minutes? ago$",
+      "",
+      "$1 分钟前"
+    ],
+    [
+      "^(\\d+)\\s+hours? ago$",
+      "",
+      "$1 小时前"
+    ],
+    [
+      "^(\\d+)\\s+days? ago$",
+      "",
+      "$1 天前"
+    ],
+    [
+      "^(\\d+)\\s+weeks? ago$",
+      "",
+      "$1 周前"
+    ],
+    [
+      "^(\\d+)\\s+months? ago$",
+      "",
+      "$1 个月前"
+    ],
+    [
+      "^a few seconds ago$",
+      "",
+      "刚刚"
+    ],
+    [
+      "^just now$",
+      "",
+      "刚刚"
+    ],
+    [
+      "^Updated\\s+(.+)$",
+      "",
+      "更新于 $1"
+    ],
+    [
+      "^Created\\s+(.+)$",
+      "",
+      "创建于 $1"
+    ],
+    [
+      "^Last used\\s+(.+)$",
+      "",
+      "上次使用：$1"
+    ],
+    [
+      "^Downloading\\s+(.+)$",
+      "",
+      "正在下载 $1"
+    ],
+    [
+      "^Loading\\s+(.+)\\.\\.\\.$",
+      "",
+      "正在加载 $1…"
+    ],
+    [
+      "^(\\d+)%\\s+complete$",
+      "",
+      "已完成 $1%"
+    ],
+    [
+      "^Version\\s+([\\d][\\w.\\-+]*)$",
+      "",
+      "版本 $1"
+    ],
+    [
+      "^ETA\\s+(.+)$",
+      "",
+      "剩余时间 $1"
+    ],
+    [
+      "^([\\d.,]+)\\s*(B|KB|MB|GB|TB)\\s+downloaded$",
+      "",
+      "已下载 $1 $2"
+    ],
+    [
+      "^([\\d.,]+)\\s*(B|KB|MB|GB|TB)\\s+left$",
+      "",
+      "剩余 $1 $2"
+    ],
+    [
+      "^([\\d.,]+)\\s*(B|KB|MB|GB|TB)\\s+of\\s+([\\d.,]+)\\s*(B|KB|MB|GB|TB)$",
+      "",
+      "$1 $2 / $3 $4"
+    ],
+    [
+      "^([\\d.,]+)\\s*(B|KB|MB|GB|TB)\\s+available$",
+      "",
+      "可用 $1 $2"
+    ],
+    [
+      "^([\\d.,]+)\\s*(B|KB|MB|GB|TB)\\s+total$",
+      "",
+      "共 $1 $2"
+    ],
+    [
+      "^([\\d.,]+)\\s*(B|KB|MB|GB|TB)$",
+      "",
+      "$1 $2"
+    ],
+    [
+      "^(\\d+)\\s*tok/s$",
+      "",
+      "$1 tok/s"
+    ],
+    [
+      "^(\\d[\\d,]*)\\s+context$",
+      "",
+      "$1 上下文"
+    ],
+    [
+      "^in\\s+(\\d+)\\s+seconds?$",
+      "",
+      "$1 秒后"
+    ],
+    [
+      "^in\\s+(\\d+)\\s+minutes?$",
+      "",
+      "$1 分钟后"
+    ],
+    [
+      "^in\\s+(\\d+)\\s+hours?$",
+      "",
+      "$1 小时后"
+    ],
+    [
+      "^in\\s+(\\d+)\\s+days?$",
+      "",
+      "$1 天后"
+    ],
+    [
+      "^(\\d+)\\s+of\\s+(\\d+)\\s+selected$",
+      "",
+      "已选择 $1 / $2 项"
+    ],
+    [
+      "^Fits on (.+)$",
+      "",
+      "适合 $1"
+    ],
+    [
+      "^Staff picks up to (.+)$",
+      "",
+      "编辑推荐，最高 $1"
+    ],
+    [
+      "^Currently Loaded \\((\\d+)\\)$",
+      "",
+      "已加载（$1）"
+    ],
+    [
+      "^Recency (↑|↓)$",
+      "",
+      "最近使用 $1"
+    ],
+    [
+      "^Size (↑|↓)$",
+      "",
+      "大小 $1"
+    ],
+    [
+      "^Downloaded (↑|↓)$",
+      "",
+      "已下载 $1"
+    ],
+    [
+      "^(\\d+) GPUs? detected with CUDA$",
+      "",
+      "检测到 $1 个 CUDA GPU"
+    ],
+    [
+      "^VRAM Capacity: (.+)$",
+      "",
+      "显存容量：$1"
+    ],
+    [
+      "^deviceId: (.+)$",
+      "",
+      "设备 ID：$1"
+    ],
+    [
+      "^GPUs? detected with CUDA$",
+      "",
+      "个 CUDA GPU 已检测"
+    ],
+    [
+      "^VRAM Capacity:$",
+      "",
+      "显存容量："
+    ],
+    [
+      "^• deviceId: (.+)$",
+      "",
+      "• 设备 ID：$1"
+    ],
+    [
+      "^• deviceId:$",
+      "",
+      "• 设备 ID："
+    ],
+    [
+      "^deviceId:$",
+      "",
+      "设备 ID："
+    ],
+    [
+      "^(\\d+)[\\s\\u00a0]+GPUs?[\\s\\u00a0]+detected[\\s\\u00a0]+with[\\s\\u00a0]+CUDA$",
+      "",
+      "检测到 $1 个 CUDA GPU"
+    ],
+    [
+      "GPUs?[\\s\\u00a0]+detected[\\s\\u00a0]+with[\\s\\u00a0]+CUDA",
+      "",
+      "个 CUDA GPU 已检测"
+    ],
+    [
+      "^Release notes\\s*›$",
+      "",
+      "发行说明 ›"
+    ],
+    [
+      "^Release notes$",
+      "",
+      "发行说明"
+    ],
+    [
+      "^Release Notes\\s*›$",
+      "",
+      "发行说明 ›"
+    ],
+    [
+      "^(\\d+(?:\\.\\d+)+)\\s*-\\s*Release Notes$",
+      "",
+      "$1 - 发行说明"
+    ],
+    [
+      "^Build (\\d+)$",
+      "",
+      "构建 $1"
+    ],
+    [
+      "Release notes",
+      "g",
+      "发行说明"
+    ],
+    [
+      "Release Notes",
+      "g",
+      "发行说明"
+    ],
+    [
+      "^Nvidia CUDA (.+) accelerated llama\\.cpp engine$",
+      "",
+      "Nvidia CUDA $1 加速的 llama.cpp 引擎"
+    ]
+  ],
+  "manual": {
+    "4 GPUs": "4 块 GPU",
+    "Loading LM Studio": "正在加载 LM Studio",
+    "1 px": "1 像素",
+    "3 px": "3 像素",
+    "6 px": "6 像素",
+    "Press Ctrl + L to load a model": "按 Ctrl + L 加载模型",
+    "llmster - Headless Mode": "llmster - 无头模式",
+    "Linux Startup Task": "Linux 启动任务",
+    "Using with LM Link": "配合 LM Link 使用",
+    "Running the Server": "运行服务器",
+    "Tools and Function Calling": "工具与函数调用",
+    "OpenAI Compatible Endpoints": "OpenAI 兼容端点",
+    "Overview": "概述",
+    "Quickstart": "快速开始",
+    "OpenAI-compatible": "OpenAI 兼容",
+    "New Folder": "新建文件夹",
+    "Send a message to the model...": "给模型发送消息...",
+    "Drop file to attach it to the chat": "将文件拖放到此处以添加到聊天",
+    "Chat with Files": "与文件对话",
+    "General Settings": "常规设置",
+    "Models Directory": "模型目录",
+    "View All": "全部",
+    "Decision Models": "决策模型",
+    "Drafters": "草稿模型",
+    "LLMs": "大语言模型",
+    "tokens": "Token",
+    "Tokens": "Token",
+    "token": "Token",
+    "Introducing": "隆重推出",
+    "README": "说明文档",
+    "Highlights": "亮点",
+    "App Settings (Ctrl + ,)": "应用设置（Ctrl + ,）"
+  }
+}
